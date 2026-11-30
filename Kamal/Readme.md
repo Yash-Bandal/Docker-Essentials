@@ -13,3 +13,19 @@ Ruby
 - Python → pip → Python packages
 - Ruby → gem → Ruby packages
 - Ruby → Kamal gem → Kamal CLI
+
+```
+Browser
+  │
+  │ https://quicklinks.test
+  ▼
+Windows IIS (:443)
+  │
+  │ Reverse proxy to http://localhost:8080
+  ▼
+Kamal Proxy (WSL2)
+  │
+  ▼
+QuickLinks API (:3000)
+
+```
